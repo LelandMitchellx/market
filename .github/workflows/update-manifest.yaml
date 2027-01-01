@@ -1,0 +1,48 @@
+name: Update Market Manifest
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - '*.js'
+      - '.github/scripts/market.manifest.mjs'
+      - '.github/workflows/update-manifest.yaml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-market-manifest
+  cancel-in-progress: false
+
+jobs:
+  update-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Market Repository
+        uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Generate Manifest
+        run: node --experimental-vm-modules .github/scripts/market.manifest.mjs . index.json
+
+      - name: Commit and Push Manifest
+        shell: bash
+        run: |
+          if git diff --quiet -- index.json; then
+            echo "index.json 无变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          git commit -m "chore: update market manifest"
+          git push origin HEAD:master
