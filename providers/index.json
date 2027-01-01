@@ -1,0 +1,576 @@
+{
+  "items": [
+    {
+      "id": "18av.mm-cg.com",
+      "name": "18AV",
+      "scriptUrl": "18av.js",
+      "scriptHash": "62d308e5833a15c94181598a525023eadecc11594358659b82fb6d1242f56a6d",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/(?:zh|en|ja|ko)/[^/]+_content/\\d+"
+        ],
+        "tags": [
+          "JAV"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "agedm.io",
+      "name": "AGE动漫",
+      "scriptUrl": "agedm.js",
+      "scriptHash": "fef237a4368de8c744fa19e1681d43bfa0bafff7456823ff07af008cbe754376",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/detail/\\d+",
+          "^/v2/detail/\\d+"
+        ],
+        "tags": [
+          "动漫"
+        ]
+      }
+    },
+    {
+      "id": "alhs.xyz",
+      "name": "艾利浩斯",
+      "scriptUrl": "alhs.js",
+      "scriptHash": "00fbe52a3955a797a3d74ebeec0d66e299afec6abcd6d83fa8c58a189d273531",
+      "meta": {
+        "mode": "novel",
+        "postPatterns": [
+          "^/posts/\\d+",
+          "^/index\\.php/archives/\\d+",
+          "^/archives/\\d+"
+        ],
+        "tags": [
+          "小说"
+        ],
+        "nsfw": true,
+        "layout": "singleRow"
+      }
+    },
+    {
+      "id": "animegarden",
+      "name": "Anime Garden",
+      "scriptUrl": "anime.garden.js",
+      "scriptHash": "e04ce3d136b791fb27993308d8beae93624b600c965e28aa30396e3a8f5d04e5",
+      "meta": {
+        "mode": "magnet",
+        "postPatterns": [
+          "^/detail/[^/]+/[^/]+"
+        ],
+        "tags": [
+          "磁力",
+          "动漫"
+        ],
+        "layout": "singleRow"
+      }
+    },
+    {
+      "id": "asmr.one",
+      "name": "ASMR1",
+      "scriptUrl": "asmr.one.js",
+      "scriptHash": "eaa1ad7cdd8bf93b35d5e692cbb8f7fb00b0a70b6b1b26688bcb42044186b542",
+      "meta": {
+        "mode": "audio",
+        "postPatterns": [
+          "^/work/(?:RJ)?\\d+",
+          "^/api/(?:work|tracks)/\\d+"
+        ],
+        "tags": [
+          "ASMR"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "asmrgay.com",
+      "name": "ASMR基佬中心",
+      "scriptUrl": "asmrgay.js",
+      "scriptHash": "6df99fc0e1cbef19854cf3bf3eb63947861cd7a5c367ab7f292e7ad542ac5a1f",
+      "meta": {
+        "mode": "audio",
+        "postPatterns": [
+          "^/asmr(?:2|4|6)?/.+"
+        ],
+        "tags": [
+          "ASMR"
+        ],
+        "nsfw": true,
+        "layout": "singleRow"
+      }
+    },
+    {
+      "id": "asmrhoney.com",
+      "name": "ASMRHoney",
+      "scriptUrl": "asmrhoney.js",
+      "scriptHash": "65bd4776fcef18c0aaaca0a2fa69b6217f743ba92a8e5a3c1f31979178968d04",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/clip/[^/]+/?$",
+          "^/audio/(?:album/)?[^/]+/?$"
+        ],
+        "tags": [
+          "ASMR"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "asmrmoon.com",
+      "name": "ASMR MOON",
+      "scriptUrl": "asmrmoon.js",
+      "scriptHash": "b4a04079bd5ceb035dc3b1e7247740add04c7c6549bff1b3bd9a3ab7bc4c08bc",
+      "meta": {
+        "mode": "audio",
+        "postPatterns": [
+          "^/(?:中文音声|日韩音声|English)/.+"
+        ],
+        "tags": [
+          "ASMR"
+        ],
+        "nsfw": true,
+        "layout": "singleRow"
+      }
+    },
+    {
+      "id": "avbebe.org",
+      "name": "Avbebe",
+      "scriptUrl": "avbebe.js",
+      "scriptHash": "0bd480f7700bc9e0784f727e203d69e48368de5363fd84581fa8d69461a597fc",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/archives/\\d+"
+        ],
+        "tags": [
+          "JAV",
+          "里番",
+          "AI"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "live.bilibili.com",
+      "name": "哔哩哔哩直播",
+      "scriptUrl": "bilibili.live.js",
+      "scriptHash": "0868f579d69f52c8ef2f0cde98049571c29768e410db2563ab0887a490de01bc",
+      "meta": {
+        "mode": "live",
+        "postPatterns": [
+          "^/\\d+(?:[/?#]|$)"
+        ],
+        "tags": [
+          "直播"
+        ]
+      }
+    },
+    {
+      "id": "book18.org",
+      "name": "色文网",
+      "scriptUrl": "book18.js",
+      "scriptHash": "005943dec3ca7d7f32d178efe2441be93dd6e12fb7cefed37023a5830b82acd9",
+      "meta": {
+        "mode": "novel",
+        "postPatterns": [
+          "^/(?:zh-hans/)?chapters/[^/]+/?$",
+          "^/(?:zh-hans/)?article/\\d+/?$",
+          "^/(?:zh-hans/)?audio/\\d+/?$",
+          "^/(?:zh-hans/)?\\d+/?$"
+        ],
+        "tags": [
+          "小说",
+          "有声"
+        ],
+        "nsfw": true,
+        "layout": "singleRow"
+      }
+    },
+    {
+      "id": "bzzdyy.com",
+      "name": "西瓜影院",
+      "scriptUrl": "bzzdyy.js",
+      "scriptHash": "18f14c53c9cf847e7811da0590d19f2261ea744cb418d61df41062081b1f6b92",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/index\\.php/vod/detail/id/\\d+",
+          "^/index\\.php/vod/play/id/\\d+"
+        ],
+        "tags": [
+          "影视"
+        ]
+      }
+    },
+    {
+      "id": "live.douyin.com",
+      "name": "抖音直播",
+      "scriptUrl": "douyin.live.js",
+      "scriptHash": "a13c1b9ebae112d5918cc49e53b4d448c3415009df7b6f9d0186c3ee0e53a331",
+      "meta": {
+        "mode": "live",
+        "postPatterns": [
+          "^/\\d+(?:[/?#]|$)",
+          "^/follow/live/\\d+(?:[/?#]|$)"
+        ],
+        "tags": [
+          "直播"
+        ]
+      }
+    },
+    {
+      "id": "girigirilove.com",
+      "name": "GiriGiri爱动漫",
+      "scriptUrl": "girigirilove.js",
+      "scriptHash": "a0ea857ce17823a1897a5e86000281b6bb404ca910f85c41376c8bf39f90cade",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/detail/\\d+",
+          "^/play/\\d+",
+          "^/GV\\d+",
+          "^/playGV\\d+"
+        ],
+        "tags": [
+          "动漫"
+        ]
+      }
+    },
+    {
+      "id": "hanime1.me",
+      "name": "Hanime1",
+      "scriptUrl": "hanime1.js",
+      "scriptHash": "3fa06bf80a152c71e6012b52f688c59c955fc680769e6781360e77350c067cdc",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/watch\\?v=\\d+"
+        ],
+        "tags": [
+          "里番"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "hentaiasmr.moe",
+      "name": "HentaiASMR",
+      "scriptUrl": "hentaiasmr.js",
+      "scriptHash": "1b86df2da9a7d5b0f54efefbe694ad4bffa396791094cd4cacb210f84ce27dc8",
+      "meta": {
+        "mode": "audio",
+        "postPatterns": [
+          "^/[^/]+[.]html$"
+        ],
+        "tags": [
+          "ASMR"
+        ],
+        "nsfw": true,
+        "layout": "singleRow"
+      }
+    },
+    {
+      "id": "hentaiclub.net",
+      "name": "绅士会所",
+      "scriptUrl": "hentaiclub.js",
+      "scriptHash": "eea3a549c3dab122de2b38b0edb69a58a4c535c538b63167d6a82f91d0c4c898",
+      "meta": {
+        "mode": "comic",
+        "postPatterns": [
+          "^/r(?:15|18)/\\d+\\.html"
+        ],
+        "tags": [
+          "写真",
+          "Cosplay"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "huangguoai.com",
+      "name": "黄果短剧",
+      "scriptUrl": "huangguoai.js",
+      "scriptHash": "c6758e59ce5eb348cae4b787318bb181fa94c8385e987ba4c3c95827612bdb60",
+      "meta": {
+        "mode": "video",
+        "layout": "singleRow",
+        "postPatterns": [
+          "^/video/\\d+"
+        ],
+        "tags": [
+          "AI",
+          "短剧"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "ik8.info",
+      "name": "爱看吧",
+      "scriptUrl": "ik8.js",
+      "scriptHash": "0c327283a0252f7e14d8d9344395120c4666408788d3c16486cc388972ed431e",
+      "meta": {
+        "mode": "novel",
+        "postPatterns": [
+          "^/book\\d+/?$"
+        ],
+        "tags": [
+          "小说"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "iwara.tv",
+      "name": "Iwara",
+      "scriptUrl": "iwara.js",
+      "scriptHash": "30cd6eed9635b278a9832e663f89122eb76997212bcc9b973471c2eb3a6b2fa8",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/video/[A-Za-z0-9]+"
+        ],
+        "tags": [
+          "MMD"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "ixxx.com",
+      "name": "iXXX",
+      "scriptUrl": "ixxx.js",
+      "scriptHash": "874e17bc04306cd1136d84ed072462e2f0448df9183c367a5e1cf33214fef561",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/out/?\\?l=",
+          "^/out/"
+        ],
+        "tags": [
+          "综合"
+        ],
+        "author": "tintok"
+      }
+    },
+    {
+      "id": "joyacg.cc",
+      "name": "JoyACG",
+      "scriptUrl": "joyacg.js",
+      "scriptHash": "cf711802084fb5fb33fa829fce6700effb43029256b30c653c9226db2a12ca99",
+      "meta": {
+        "mode": "comic",
+        "postPatterns": [
+          "^/\\d+/?$"
+        ],
+        "tags": [
+          "本子",
+          "里番"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "mikan",
+      "name": "蜜柑计划",
+      "scriptUrl": "mikan.js",
+      "scriptHash": "ee8a2438a4dda4205947d508ddc471f5ece0ae5f9aa2e74f484347e2b06345f2",
+      "meta": {
+        "mode": "magnet",
+        "postPatterns": [
+          "^/Home/Bangumi/\\d+",
+          "^/Home/Episode/[0-9a-fA-F]+"
+        ],
+        "tags": [
+          "磁力",
+          "动漫"
+        ],
+        "layout": "singleRow"
+      }
+    },
+    {
+      "id": "missav",
+      "name": "MISSAV",
+      "scriptUrl": "missav.js",
+      "scriptHash": "1fb4d578c579b29506979cf8d85bf31506b523fafd86c2264058d186ee6577cf",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/(?:dm\\d+/)?(?:[a-z]{2}/)?(?:[a-z0-9]+-)+?\\d+"
+        ],
+        "tags": [
+          "JAV"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "moonci.com",
+      "name": "月之祠",
+      "scriptUrl": "moonci.js",
+      "scriptHash": "7f0b2b34e44b149d50632866f099e978434ba4b50eca13c7fd83d042bd98991c",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/anime/\\d+\\.html",
+          "^/anime/\\d+/play/\\d+-\\d+\\.html"
+        ],
+        "tags": [
+          "动漫"
+        ],
+        "author": "tintok"
+      }
+    },
+    {
+      "id": "mutedm.com",
+      "name": "MuteFun动漫",
+      "scriptUrl": "mutedm.js",
+      "scriptHash": "41e4d47edf1bcc83ffbfa788dcfa62bc65daf401ff4834154646c13797901003",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/video/\\d+"
+        ],
+        "tags": [
+          "动漫"
+        ],
+        "author": "tintok"
+      }
+    },
+    {
+      "id": "nhentai",
+      "name": "NHentai",
+      "scriptUrl": "nhentai.js",
+      "scriptHash": "e0522874397c2add95e01432f136b7b28fb80c1f7c35108d7438dcd904f1a7a6",
+      "meta": {
+        "mode": "comic",
+        "postPatterns": [
+          "^/g/\\d+"
+        ],
+        "tags": [
+          "本子"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "nicecat.cc",
+      "name": "NiceCat",
+      "scriptUrl": "nicecat.js",
+      "scriptHash": "ae77e8ec23edf2244b737b19251e2f640363b4a9a46cb7b1eb5486affd9f01fa",
+      "meta": {
+        "mode": "comic",
+        "postPatterns": [
+          "^/comic/info/id\\.[^/]+",
+          "^/comic/book/reader/id\\.[^/]+"
+        ],
+        "tags": [
+          "本子"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "nyaa",
+      "name": "Nyaa",
+      "scriptUrl": "nyaa.js",
+      "scriptHash": "cd7ed5211ec44b6401a6b192714034974e607831f621a935071a5a987dc36da4",
+      "meta": {
+        "mode": "magnet",
+        "postPatterns": [
+          "^/view/\\d+"
+        ],
+        "tags": [
+          "磁力",
+          "动漫"
+        ],
+        "layout": "singleRow"
+      }
+    },
+    {
+      "id": "zh.stripchat.com",
+      "name": "Stripchat",
+      "scriptUrl": "stripchat.js",
+      "scriptHash": "02b18d6de70e870dfadf2ac1c8eca91a17d5c4de32626d5b5a468ac25cbae632",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/[a-zA-Z0-9._-]+$"
+        ],
+        "tags": [
+          "直播"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "sukebei",
+      "name": "Sukebei",
+      "scriptUrl": "sukebei.js",
+      "scriptHash": "d91d3dae8a1416bb273b17cf442a397a1f55c380c7f4e4f0d96768896cb267ab",
+      "meta": {
+        "mode": "magnet",
+        "postPatterns": [
+          "^/view/\\d+"
+        ],
+        "tags": [
+          "磁力"
+        ],
+        "nsfw": true,
+        "layout": "singleRow"
+      }
+    },
+    {
+      "id": "vivyv.com",
+      "name": "vivyTV",
+      "scriptUrl": "vivyv.js",
+      "scriptHash": "6b1a5a26bc7615fe52f7639fef5de18bc21f93793edb6222cd2ff9eec049c747",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/anime/\\d+",
+          "[?&]play=\\d+"
+        ],
+        "tags": [
+          "动漫"
+        ]
+      }
+    },
+    {
+      "id": "wnacg.ru",
+      "name": "绅士漫画",
+      "scriptUrl": "wnacg.js",
+      "scriptHash": "c7fa2fa5aa03614bd59305e7f7d52858519d8a3b4acd63b766baf43caf249dbe",
+      "meta": {
+        "mode": "comic",
+        "postPatterns": [
+          "^/photos-(?:index|slide|list)-aid-\\d+"
+        ],
+        "tags": [
+          "本子"
+        ],
+        "nsfw": true
+      }
+    },
+    {
+      "id": "xvideos.com",
+      "name": "XVideos",
+      "scriptUrl": "xvideos.js",
+      "scriptHash": "996a8af234d34b96bbfbc1b9ecee708f9377267dea158f2f3b1a2a77927d23e8",
+      "meta": {
+        "mode": "video",
+        "postPatterns": [
+          "^/video\\.[a-z0-9]+/"
+        ],
+        "tags": [
+          "综合"
+        ],
+        "nsfw": true
+      }
+    }
+  ]
+}
