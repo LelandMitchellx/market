@@ -1,0 +1,1 @@
+export default { id: 'e2e.smoke.test', name: 'E2E 冒烟测试 喵' };
