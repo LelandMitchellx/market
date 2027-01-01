@@ -25,6 +25,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: master
+          token: ${{ secrets.MARKET_PUSH_TOKEN }}
 
       - name: Setup Node
         uses: actions/setup-node@v4
